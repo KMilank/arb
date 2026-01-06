@@ -1,0 +1,98 @@
+/* RESPONSIVE FIX - Add this inside the <style> tag before </style> */
+
+/* Remove max-height constraint for all screens */
+.view-container {
+    max-height: none !important;
+    min-height: calc(100vh - 100px);
+}
+
+/* Mobile: ensure proper spacing */
+@media (max-width: 480px) {
+    .view-container {
+        min-height: auto;
+        max-height: none;
+    }
+    
+    .main-content {
+        min-height: calc(100vh - 80px);
+    }
+}
+
+/* Tablet: balanced layout */
+@media (min-width: 481px) and (max-width: 768px) {
+    .view-container {
+        min-height: calc(100vh - 100px);
+        max-height: none;
+    }
+    
+    .customer-view {
+        max-height: none;
+    }
+}
+
+/* Desktop: full screen utilization */
+@media (min-width: 769px) {
+    .main-content {
+        padding: 2rem;
+        min-height: calc(100vh - 100px);
+    }
+    
+    .view-container {
+        max-height: none;
+        min-height: calc(100vh - 140px);
+    }
+    
+    .customer-view {
+        width: 384px;
+        max-height: none;
+    }
+    
+    .staff-container {
+        flex-direction: row;
+        height: 100%;
+    }
+    
+    .sidebar {
+        width: 220px;
+        min-width: 220px;
+        overflow-y: auto;
+        order: 1;
+    }
+    
+    .staff-main {
+        flex: 1;
+        overflow-y: auto;
+        order: 2;
+    }
+    
+    .nav-menu {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .nav-menu-btn {
+        flex-direction: row;
+        gap: 0.5rem;
+        width: 100%;
+    }
+    
+    .nav-menu-btn span:last-child {
+        display: inline;
+    }
+}
+
+/* Large screens: optimize table and content */
+@media (min-width: 1024px) {
+    .staff-view {
+        max-width: 100%;
+    }
+    
+    .staff-main {
+        min-width: auto;
+    }
+    
+    table {
+        font-size: 1rem;
+        width: 100%;
+    }
+}

@@ -1,0 +1,73 @@
+/* Copy this entire block and replace lines 2135-2172 in index.html */
+
+    /* Desktop: 769px and above */
+    @media (min-width: 769px) {
+        .main-content {
+            padding: 2rem;
+            min-height: calc(100vh - 100px);
+        }
+        
+        .view-container {
+            max-height: none;
+            min-height: calc(100vh - 140px);
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .customer-view {
+            width: 384px;
+            max-height: none;
+        }
+        
+        .staff-container {
+            flex-direction: row;
+            height: 100%;
+        }
+        
+        .sidebar {
+            width: 220px;
+            min-width: 220px;
+            overflow-y: auto;
+            order: 1;
+        }
+        
+        .staff-main {
+            flex: 1;
+            overflow: auto;
+            order: 2;
+        }
+        
+        .nav-menu {
+            flex-direction: column;
+            gap: 0.5rem;
+            overflow-y: auto;
+        }
+        
+        .nav-menu-btn {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            width: 100%;
+        }
+        
+        .nav-menu-btn span:last-child {
+            display: inline;
+        }
+    }
+    
+    /* Large screens: 1024px and above */
+    @media (min-width: 1024px) {
+        .staff-view {
+            max-width: 100%;
+        }
+        
+        .staff-main {
+            min-width: auto;
+        }
+        
+        table {
+            font-size: 1rem;
+            width: 100%;
+        }
+    }
+
